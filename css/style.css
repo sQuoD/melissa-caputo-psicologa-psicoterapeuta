@@ -54,7 +54,7 @@ header {
 }
 
 .navbar-nav .nav-link {
-    color: var(--text-dark) !important;
+    color: var(--primary-blue) !important;
     font-weight: 500;
     padding: 0.5rem 1.2rem !important;
     transition: var(--transition);
@@ -154,6 +154,7 @@ section {
 }
 
 .section-title {
+    color: var(--primary-blue);
     text-align: center;
     margin-bottom: 4rem;
     position: relative;
@@ -212,6 +213,67 @@ section {
     margin-bottom: 1rem;
 }
 
+
+.contact-cards .custom-card {
+    height: 100%;
+    padding: 1.5rem 1.25rem;
+}
+
+.contact-cards .card-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 1rem;
+}
+
+.contact-cards .custom-card h5 {
+    margin-bottom: 0.75rem;
+}
+
+.contact-cards .custom-card > p:last-child {
+    margin-bottom: 0;
+}
+
+.studio-map-link {
+    display: block;
+    margin-bottom: 0.75rem;
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+.studio-map-link:focus-visible {
+    outline: 2px solid var(--primary-blue);
+    outline-offset: 3px;
+}
+
+.studio-map-city,
+.studio-map-address,
+.studio-map-action {
+    display: block;
+}
+
+.studio-map-city {
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.studio-map-address {
+    margin-top: 0;
+    font-size: 0.875rem;
+}
+
+.studio-map-action {
+    margin-top: 0.125rem;
+    color: var(--primary-blue);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.studio-map-link:hover .studio-map-action {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 .custom-card p {
     color: var(--text-light);
     font-size: 0.95rem;
@@ -256,6 +318,36 @@ section {
 #chiSono:hover {
     background-color: var(--primary-blue);
     color: var(--white);
+}
+
+.percorso-invito {
+    background: linear-gradient(135deg, #e5efff 0%, #cbdfff 100%);
+    box-shadow: 0 8px 24px rgba(26, 75, 158, 0.08);
+}
+
+.percorso-invito p {
+    color: var(--text-dark);
+}
+
+.percorso-invito .btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.percorso-invito .btn:hover,
+.percorso-invito .btn:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(26, 75, 158, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .percorso-invito .btn {
+        transition: none;
+    }
+
+    .percorso-invito .btn:hover,
+    .percorso-invito .btn:focus-visible {
+        transform: none;
+    }
 }
 
 /* Footer */
